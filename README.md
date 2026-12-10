@@ -1,4 +1,4 @@
-## Hi, I'm Aridj 👋
+## Hi, Welcome to my profile!
 
 Final-year Computer Science student in Algeria. I like building things people can touch and play with — games for kids, hardware, and low-level code.
 
