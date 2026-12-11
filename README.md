@@ -14,3 +14,5 @@ Final-year Computer Science student in Algeria. I like building things people ca
 **Tools:** C · C++ · Python · JavaScript · Lua · Django · Arduino / ESP32 / Raspberry Pi · Figma · Premiere Pro · Blender (learning)
 
 🏆 1st place, Algeria 2.0 MAKERS² Hackathon (smart irrigation) · Team leader, NASA Space Apps 2026
+
+📫 [LinkedIn](https://www.linkedin.com/in/aridj-b-228a62365) · aridj0maya@gmail.com
